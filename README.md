@@ -4,11 +4,11 @@ The state file is typically created on the first write (e.g. running `terraform 
 
 - When is the lock file present?
 
-The lock file is present when a Terraform operation that modifies the state is in progress, such as during `terraform apply`, preventing concurrent operations from corrupting the state.
+The lock file is present when a Terraform operation that modifies the state is in progress, such as during `terraform apply`.
 
 - Is the lock file always in the bucket after it is created?
 
-No, the lock file is not always present in the bucket. It is created temporarily during operations that modify the state and is removed once the operation is complete.
+No, the lock file is not always present in the bucket. It is created temporarily during state modifications and operations. It is removed once the operation is complete.
 
 Terraform State File Screenshot
 ![alt text](state-file.png)
